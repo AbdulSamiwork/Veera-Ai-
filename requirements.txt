@@ -1,0 +1,13 @@
+SpeechRecognition
+pyttsx3
+PyAudio
+psutil
+edge-tts
+pycaw
+comtypes
+screen-brightness-control
+Pillow
+customtkinter
+requests
+requests
+
